@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daniel · Proyectos</title>
+  <meta name="description" content="Daniel: estudiante de Mantenimiento Electromecánico que programa herramientas para su día a día.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0e14'/><text x='7' y='23' font-family='monospace' font-size='18' font-weight='bold' fill='%2339ff9f'>&gt;_</text></svg>">
+</head>
+<body>
+
+  <!-- ===== Menu de arriba ===== -->
+  <header class="menu">
+    <a href="#inicio" class="logo">&gt;_ daniel</a>
+    <nav>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Portada ===== -->
+    <section id="inicio" class="portada">
+      <p class="terminal"><span class="prompt">daniel@pc:~$</span> <span id="escribiendo"></span><span class="cursor">▌</span></p>
+      <h1>Hola, soy <span class="acento">Daniel</span>.</h1>
+      <p class="intro">
+        Estudio <strong>Mantenimiento Electromecánico</strong> y programo herramientas
+        para resolver problemas de mi día a día: simuladores para clase, apps de escritorio,
+        bots y cacharros con ESP32.
+      </p>
+      <div class="botones">
+        <a href="#proyectos" class="boton principal">Ver proyectos</a>
+        <a href="#sobre-mi" class="boton">Sobre mí</a>
+      </div>
+    </section>
+
+    <!-- ===== Proyectos ===== -->
+    <section id="proyectos">
+      <h2><span class="numero">01.</span> Proyectos</h2>
+
+      <!-- Filtros: el JavaScript oculta las tarjetas que no tienen esa etiqueta -->
+      <div class="filtros" role="group" aria-label="Filtrar proyectos">
+        <button class="filtro activo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="web">Web</button>
+        <button class="filtro" data-filtro="python">Python</button>
+        <button class="filtro" data-filtro="windows">Windows</button>
+      </div>
+
+      <div class="tarjetas">
+
+        <article class="tarjeta destacada" data-etiquetas="web windows">
+          <div class="tarjeta-cabecera">
+            <span class="icono">⚡</span>
+            <span class="estado">v1.1</span>
+          </div>
+          <h3>TecnoSim</h3>
+          <p>
+            Simulador de esquemas eléctricos para clase. Montas el circuito con interruptores,
+            contactores, fusibles o magnetotérmicos, lo simulas, mides con el polímetro y
+            buscas <strong>averías</strong> como un cable cortado o un contacto pegado.
+            Exporta el esquema a PDF para entregarlo.
+          </p>
+          <p class="detalle">Funciona sin conexión: en el navegador, como programa de Windows y como app de Android.</p>
+          <ul class="tecnologias"><li>HTML</li><li>JavaScript</li><li>Windows</li><li>Android</li></ul>
+        </article>
+
+        <article class="tarjeta" data-etiquetas="python windows">
+          <div class="tarjeta-cabecera">
+            <span class="icono">🧹</span>
+            <span class="estado">v1.2</span>
+          </div>
+          <h3>CleanSheet</h3>
+          <p>
+            Programa de escritorio que limpia archivos CSV y Excel: duplicados, filas vacías,
+            fechas mezcladas o números guardados como texto. Primero muestra un diagnóstico y luego
+            aplica solo lo que elijas. Puede limpiar muchos archivos a la vez, y el original nunca se toca.
+          </p>
+          <ul class="tecnologias"><li>Python</li><li>Excel</li><li>Windows</li></ul>
+          <a class="enlace" href="https://shadowdragon822.github.io/cleansheet-web/es/" target="_blank" rel="noopener">Ver la web de CleanSheet →</a>
+        </article>
+
+        <article class="tarjeta" data-etiquetas="python">
+          <div class="tarjeta-cabecera">
+            <span class="icono">🏍️</span>
+            <span class="estado">Nuevo</span>
+          </div>
+          <h3>Garaje Bot</h3>
+          <p>
+            Bot de Telegram para llevar el mantenimiento de la moto. Le dices los km y te avisa
+            de lo que toca (aceite, cadena, pastillas…). También te recuerda la ITV y el seguro,
+            y guarda un historial de gastos. Cada mes te manda además un resumen de lo que se acumula en Descargas.
+          </p>
+          <p class="detalle">Sin librerías externas: gasta unos 26 MB de RAM.</p>
+          <ul class="tecnologias"><li>Python</li><li>Telegram API</li></ul>
+        </article>
+
+        <article class="tarjeta" data-etiquetas="windows">
+          <div class="tarjeta-cabecera">
+            <span class="icono">🖥️</span>
+            <span class="estado">Script</span>
+          </div>
+          <h3>Actualizador de drivers</h3>
+          <p>
+            Comprueba si hay un driver nuevo de NVIDIA y te pregunta antes de instalarlo. Si no tienes
+            el asistente de Intel, te ofrece instalarlo. Puede mandarte un aviso al móvil con ntfy.
+          </p>
+          <ul class="tecnologias"><li>PowerShell</li><li>Windows</li></ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Sobre mi ===== -->
+    <section id="sobre-mi">
+      <h2><span class="numero">02.</span> Sobre mí</h2>
+      <div class="sobre-mi">
+        <div class="texto">
+          <p>
+            Por la mañana estoy en clase de <strong>Mantenimiento Electromecánico</strong>: cuadros eléctricos,
+            neumática, mecánica… Por la tarde suelo acabar programando algo que me ahorre trabajo.
+          </p>
+          <p>
+            Me gusta entender cómo funcionan las cosas, ya sea un motor, un circuito o un programa,
+            y hacerme mis propias herramientas en vez de buscar una que casi sirva.
+          </p>
+        </div>
+
+        <ul class="aficiones">
+          <li><span>🏍️</span><div><strong>Motos</strong><small>Aprendiendo mecánica poco a poco</small></div></li>
+          <li><span>🎧</span><div><strong>Música</strong><small>Siempre hay algo sonando</small></div></li>
+          <li><span>⛏️</span><div><strong>Minecraft con mods</strong><small>All the Mods 10, hasta que se queda sin RAM</small></div></li>
+          <li><span>🎯</span><div><strong>Valorant</strong><small>Unas partidas para desconectar</small></div></li>
+          <li><span>🧩</span><div><strong>Impresión 3D</strong><small>Cajas, soportes y piezas para mis proyectos</small></div></li>
+          <li><span>🔌</span><div><strong>Electrónica</strong><small>Arduino y ESP32</small></div></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hecha a mano por Daniel · <span id="anio"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
