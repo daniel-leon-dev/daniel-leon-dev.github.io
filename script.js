@@ -57,7 +57,7 @@ filtros.forEach((boton) => {
 });
 
 // ===== 3. Las tarjetas aparecen suavemente al bajar con el scroll =====
-const animables = document.querySelectorAll(".tarjeta, .aficiones li, .sobre-mi .texto");
+const animables = document.querySelectorAll(".tarjeta, .area, .hito, .datos li, .sobre-mi .texto");
 animables.forEach((el) => el.classList.add("aparece"));
 
 const observador = new IntersectionObserver((entradas) => {
